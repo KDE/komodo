@@ -40,48 +40,9 @@ MouseArea {
             anchors.bottom: parent.bottom
             anchors.right: parent.right
             
-            property int numIncompleteTasks: 0
+            visible: root.isLoaded && plasmoid.configuration.showBadge && filteredBadgeModel.count > 0
 
-            visible: root.isLoaded && plasmoid.configuration.showBadge && numIncompleteTasks > 0
-
-            Component.onCompleted: countIncompleteTasks();
-
-            Connections {
-                target: todoModel
-
-                function onFilePathChanged() {
-                    badge.countIncompleteTasks();
-                }
-
-                function onDataChanged() {
-                    badge.countIncompleteTasks();
-                }
-            }
-
-            Connections {
-                target: filteredModel
-
-                function onPrimaryFilterChanged() {
-                    badge.countIncompleteTasks();
-                }
-            }
-
-            function countIncompleteTasks() {
-                numIncompleteTasks = 0;
-                for (let i = 0; i < todoModel.rowCount(); i++) {
-                    const item = todoModel.index(i, 0);
-
-                    if (!filteredModel.itemMatchesPrimaryFilter(item))
-                        continue;
-
-                    if (todoModel.data(item, TodoModel.CompletionRole))
-                        continue;
-
-                    numIncompleteTasks++;
-                }
-            }
-
-            text: numIncompleteTasks.toString()
+            text: filteredBadgeModel.count.toString()
             icon: parent
         }
     }

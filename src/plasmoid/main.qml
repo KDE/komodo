@@ -60,6 +60,14 @@ PlasmoidItem {
         }
     }
 
+    TodoFilterProxyModel {
+        id: filteredBadgeModel
+        sourceModel: todoModel
+
+        primaryFilter: filteredModel.primaryFilter
+        secondaryFilter: "isNotCompleted"
+    }
+
     Plasmoid.contextualActions: [
         PlasmaCore.Action {
             id: manageAction
