@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: komodo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 01:09+0000\n"
-"PO-Revision-Date: 2026-08-29 20:36+0300\n"
+"PO-Revision-Date: 2026-12-05 20:56+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -361,13 +361,13 @@ msgstr ""
 "kurallarını kullanan bir yapılacaklar listesi uygulamasıdır.</"
 "p><p>Kurallarını öğrenmesi pek kolaydır ve KomoDo içinde ilgili yardım "
 "bölümleri bulunur: <br>Araç çubuğunda <i><interface>Yardım…</interface></i> "
-"düğmesine tıklayın.<br>Bir görevi düzenlerken <i><interface>Sözdizim Bilgisi…"
-"</interface></i> düğmesine tıklayın.</p><p>Kuralları ister harfiyen veya "
-"keyfinize göre kullanabilirsiniz.<br>Görevlerinizi yönetmenin ideal yolunu "
-"bulmak için yeni şeyler denemekten çekinmeyin.</p><p>Var olan bir listeyi "
-"açmak için <i><interface>Yapılacak Listesi Aç…</interface></i> düğmesini "
-"veya yeni bir liste başlatmak için <i><interface>Yeni Yapılacak Listesi "
-"Oluştur…</interface></i> düğmesini kullanın.</p>"
+"düğmesine tıklayın.<br>Bir görevi düzenlerken <i><interface>Söz Dizimi "
+"Bilgisi…</interface></i> düğmesine tıklayın.</p><p>Kuralları ister harfiyen "
+"veya keyfinize göre kullanabilirsiniz.<br>Görevlerinizi yönetmenin ideal "
+"yolunu bulmak için yeni şeyler denemekten çekinmeyin.</p><p>Var olan bir "
+"listeyi açmak için <i><interface>Yapılacak Listesi Aç…</interface></i> "
+"düğmesini veya yeni bir liste başlatmak için <i><interface>Yeni Yapılacak "
+"Listesi Oluştur…</interface></i> düğmesini kullanın.</p>"
 
 #: src/ui/TodoDelegate.qml:70
 #, kde-format
@@ -433,7 +433,7 @@ msgstr "Bir tarih seçicisi aç ve imleç konumunda yerleştir"
 #: src/ui/TodoDelegate.qml:379
 #, kde-format
 msgid "Syntax Information"
-msgstr "Sözdizim Bilgisi"
+msgstr "Söz Dizimi Bilgisi"
 
 #: src/ui/TodoDelegate.qml:384
 #, kde-format
@@ -469,12 +469,12 @@ msgstr ""
 #: src/ui/TodoDelegate.qml:389
 #, kde-format
 msgid "Syntax Information…"
-msgstr "Sözdizim Bilgisi…"
+msgstr "Söz Dizimi Bilgisi…"
 
 #: src/ui/TodoDelegate.qml:397
 #, kde-format
 msgid "Show todo.txt syntax reference"
-msgstr "todo.txt sözdizim başvurusunu göster"
+msgstr "todo.txt söz dizimi başvurusunu göster"
 
 #: src/ui/TodoDelegate.qml:411
 #, kde-format
