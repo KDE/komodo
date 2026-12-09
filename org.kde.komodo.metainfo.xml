@@ -31,7 +31,7 @@
   <name xml:lang="uk">KomoDo</name>
   <name xml:lang="zh-CN">KomoDo</name>
   <name xml:lang="zh-TW">KomoDo</name>
-  <summary>Work on To-Do lists</summary>
+  <summary>Work on to-do lists</summary>
   <summary xml:lang="ar">اعمل على قوائم المهام</summary>
   <summary xml:lang="ca">Treballa amb llistes de tasques pendents</summary>
   <summary xml:lang="ca-valencia">Treballa amb llistes de tasques pendents</summary>
@@ -297,8 +297,8 @@
     <binary>komodo</binary>
   </provides>
   <branding>
-    <color type="primary" scheme_preference="light">#cbffbe</color>
-    <color type="primary" scheme_preference="dark">#364133</color>
+    <color type="primary" scheme_preference="light">#1aa9f4</color>
+    <color type="primary" scheme_preference="dark">#1aa9f4</color>
   </branding>
   <releases>
     <release version="1.6.0" date="2026-02-20">
