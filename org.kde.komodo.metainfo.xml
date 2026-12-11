@@ -32,30 +32,6 @@
   <name xml:lang="zh-CN">KomoDo</name>
   <name xml:lang="zh-TW">KomoDo</name>
   <summary>Work on to-do lists</summary>
-  <summary xml:lang="ar">اعمل على قوائم المهام</summary>
-  <summary xml:lang="ca">Treballa amb llistes de tasques pendents</summary>
-  <summary xml:lang="ca-valencia">Treballa amb llistes de tasques pendents</summary>
-  <summary xml:lang="cs">Práce na seznamech úkolů</summary>
-  <summary xml:lang="de">An Aufgabenlisten arbeiten</summary>
-  <summary xml:lang="es">Trabajar con listas de tareas pendientes</summary>
-  <summary xml:lang="eu">Egitekoen zerrendetan lan egin</summary>
-  <summary xml:lang="fi">Käytä tehtäväluetteloja</summary>
-  <summary xml:lang="fr">Travailler sur les listes de tâches à faire</summary>
-  <summary xml:lang="he">עבודה על רשימות מטלות</summary>
-  <summary xml:lang="it">Lavora su elenchi di cose da fare</summary>
-  <summary xml:lang="ka">მუშაობა გეგმის სიებზე</summary>
-  <summary xml:lang="ko">할 일 목록 관리</summary>
-  <summary xml:lang="lt">Dirbti su užduočių sąrašais</summary>
-  <summary xml:lang="nl">Werk op todo.txt bestanden</summary>
-  <summary xml:lang="pt-BR">Trabalhar em listas de tarefas</summary>
-  <summary xml:lang="ru">Работа со списками задач</summary>
-  <summary xml:lang="sk">Pracovať so zoznamami úloh</summary>
-  <summary xml:lang="sl">Delo na seznamih todo.txt</summary>
-  <summary xml:lang="sv">Arbeta med uppgiftslistor</summary>
-  <summary xml:lang="tr">Yapılacaklar listeleri ile çalışın</summary>
-  <summary xml:lang="uk">Робота над списками завдань</summary>
-  <summary xml:lang="zh-CN">处理待办事项列表</summary>
-  <summary xml:lang="zh-TW">待辦事項清單</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-or-later</project_license>
   <project_group>KDE</project_group>
