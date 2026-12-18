@@ -1,0 +1,493 @@
+# Latvian translation for komodo.
+# This file is distributed under the same license as the komodo package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: komodo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-05 01:09+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: src/main.cpp:35
+#, kde-format
+msgctxt "@title"
+msgid "KomoDo"
+msgstr "KomoDo"
+
+#: src/main.cpp:39
+#, kde-format
+msgid "Work on To-Do lists"
+msgstr "Darbs ar uzdevumu sarakstiem"
+
+#: src/main.cpp:43
+#, kde-format
+msgid "© 2025 Akseli Lahtinen"
+msgstr "© 2025 Akseli Lahtinen"
+
+#: src/main.cpp:44
+#, kde-format
+msgctxt "@info:credit"
+msgid "Akseli Lahtinen"
+msgstr "Akseli Lahtinen"
+
+#: src/main.cpp:45
+#, kde-format
+msgctxt "@info:credit"
+msgid "Author"
+msgstr "Autors"
+
+#: src/main.cpp:51
+#, kde-format
+msgctxt "Longer description in about page"
+msgid ""
+"<p>KomoDo is a todo manager that uses todo.txt specification. It parses any "
+"compliant todo.txt files and turns them into easy to use list of tasks.</p>"
+msgstr ""
+"<p>KomoDo ir uzdevumu pārvaldnieks, kas lieto todo.txt specifikāciju. Tas "
+"parsē jebkuras atbilstošas todo.txt datnes un pārvērš tās viegli lietojamā "
+"uzdevumu sarakstā.</p>"
+
+#: src/main.cpp:59
+#, kde-format
+msgctxt "@info:shell"
+msgid "Insert the given text in the search bar."
+msgstr "Ievietot norādīto tekstu meklēšanas joslā."
+
+#: src/main.cpp:61
+#, kde-format
+msgctxt "@info:shell"
+msgid ""
+"Open the file with the given name. The filename in the config will be "
+"ignored."
+msgstr ""
+"Atvērt datni ar norādīto nosaukumu. Konfigurācijā norādītais datnes "
+"nosaukums tiks ignorēts."
+
+#: src/Main.qml:16
+#, kde-format
+msgid "KomoDo"
+msgstr "KomoDo"
+
+#: src/plasmoid/config.qml:9
+#, kde-format
+msgctxt "@title:tab Configuration category"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: src/plasmoid/configGeneral.qml:24
+#, kde-format
+msgctxt "@option:check"
+msgid "Show number of incomplete tasks when on a panel"
+msgstr "Rādīt nepabeigto uzdevumu skaitu, ja atrodas panelī"
+
+#: src/plasmoid/configGeneral.qml:28
+#, kde-format
+msgctxt "@info:tooltip Near the 'show badge' checkbox"
+msgid "Tasks which are hidden by the search filter are not counted."
+msgstr "Uzdevumi, ko slēpj meklēšanas filtrs, netiek skaitīti."
+
+#: src/plasmoid/configGeneral.qml:33
+#, kde-format
+msgctxt "@label"
+msgid "File path:"
+msgstr "Datnes ceļš:"
+
+#: src/plasmoid/configGeneral.qml:39
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Path to To-Do list…"
+msgstr "Ceļš uz uzdevumu sarakstu…"
+
+#: src/plasmoid/configGeneral.qml:47
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose To-Do list…"
+msgstr "Izvēlēties uzdevumu sarakstu…"
+
+#: src/plasmoid/configGeneral.qml:57
+#, kde-format
+msgctxt "@label:filedialog"
+msgid "Choose a To-Do list"
+msgstr "Izvēlieties uzdevumu sarakstu"
+
+#: src/plasmoid/configGeneral.qml:58 src/plasmoid/FullRepresentation.qml:96
+#, kde-format
+msgctxt "Filename filter"
+msgid "Text files (*.txt)"
+msgstr "Teksta datnes (*.txt)"
+
+#: src/plasmoid/configGeneral.qml:73
+#, kde-format
+msgctxt "@label:group, followed by 'show' or 'hide, use ... instead'"
+msgid "Search bar:"
+msgstr "Meklēšanas josla:"
+
+#: src/plasmoid/configGeneral.qml:74
+#, kde-format
+msgctxt "@option:check, show search bar, following 'search bar'"
+msgid "Show"
+msgstr "Rādīt"
+
+#: src/plasmoid/configGeneral.qml:81
+#, kde-format
+msgctxt "@option:check, hide search bar, following 'search bar'"
+msgid "Hide, use these values instead:"
+msgstr "Slēpt, tā vietā lietot šīs vērtības:"
+
+#: src/plasmoid/configGeneral.qml:97
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search term…"
+msgstr "Meklējamais teksts…"
+
+#: src/plasmoid/configGeneral.qml:117 src/plasmoid/FullRepresentation.qml:61
+#, kde-format
+msgctxt "@item:inmenu Secondary filter, show all tasks"
+msgid "Show All"
+msgstr "Rādīt visus"
+
+#: src/plasmoid/configGeneral.qml:121 src/plasmoid/FullRepresentation.qml:65
+#, kde-format
+msgctxt "@item:inmenu Secondary filter, show tasks with due date"
+msgid "Due Date"
+msgstr "Izpildes termiņš"
+
+#: src/plasmoid/configGeneral.qml:125 src/plasmoid/FullRepresentation.qml:69
+#, kde-format
+msgctxt "@item:inmenu Secondary filter, show incomplete tasks"
+msgid "Incomplete"
+msgstr "Nepabeigtie"
+
+#: src/plasmoid/configGeneral.qml:129 src/plasmoid/FullRepresentation.qml:73
+#, kde-format
+msgctxt "@item:inmenu Secondary filter, show completed tasks"
+msgid "Completed"
+msgstr "Pabeigtie"
+
+#: src/plasmoid/FullRepresentation.qml:120 src/TodoPage.qml:357
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No To-Dos found."
+msgstr "Neviens uzdevums nav atrasts."
+
+#: src/plasmoid/FullRepresentation.qml:124
+#, kde-format
+msgctxt "@action:button Shown when the to-do list is empty"
+msgid "Edit in KomoDo…"
+msgstr "Rediģēt lietotnē KomoDo…"
+
+#: src/plasmoid/FullRepresentation.qml:133 src/TodoPage.qml:364
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Welcome to KomoDo!"
+msgstr "Laipni lūdzam KomoDo!"
+
+#: src/plasmoid/FullRepresentation.qml:137 src/TodoPage.qml:239
+#, kde-format
+msgctxt "@action:button"
+msgid "Open To-Do List…"
+msgstr "Atvērt uzdevumu sarakstu…"
+
+#: src/plasmoid/main.qml:25
+#, kde-format
+msgctxt "@info:tooltip title, shown on hover"
+msgid "KomoDo Tasks"
+msgstr "KomoDo uzdevumi"
+
+#: src/plasmoid/main.qml:26
+#, kde-format
+msgctxt "@info:tooltip description, shown on hover"
+msgid "Manage your tasks at a glance"
+msgstr "Pārvaldiet uzdevumus vienā acu uzmetienā"
+
+#: src/plasmoid/main.qml:74
+#, kde-format
+msgctxt "@action:inmenu Open the KomoDo app"
+msgid "Manage Tasks…"
+msgstr "Pārvaldīt uzdevumus…"
+
+#: src/TodoPage.qml:89
+#, kde-format
+msgid "Delete To-Do"
+msgstr "Dzēst uzdevumu"
+
+#: src/TodoPage.qml:101
+#, kde-format
+msgid "Are you sure you wish to delete this To-Do?"
+msgstr "Vai tiešām vēlaties dzēst šo uzdevumu?"
+
+#: src/TodoPage.qml:157
+#, kde-format
+msgid "Filter:"
+msgstr "Filtrs:"
+
+#: src/TodoPage.qml:168
+#, kde-format
+msgid "Show All"
+msgstr "Rādīt visus"
+
+#: src/TodoPage.qml:172
+#, kde-format
+msgid "Due Date"
+msgstr "Izpildes termiņš"
+
+#: src/TodoPage.qml:176
+#, kde-format
+msgid "Incomplete"
+msgstr "Nepabeigtie"
+
+#: src/TodoPage.qml:180
+#, kde-format
+msgid "Completed"
+msgstr "Pabeigtie"
+
+#: src/TodoPage.qml:208
+#, kde-format
+msgid ""
+"This To-Do list has been changed externally. Reloading it is strongly "
+"advised!"
+msgstr ""
+"Šis uzdevumu saraksts ir mainīts ārēji. Ļoti ieteicams to ielādēt no jauna!"
+
+#: src/TodoPage.qml:214
+#, kde-format
+msgctxt "@action:button"
+msgid "Reload"
+msgstr "Pārlādēt"
+
+#: src/TodoPage.qml:226
+#, kde-format
+msgid ""
+"This To-Do list has been deleted! Open another To-Do list or create new one."
+msgstr ""
+"Šis uzdevumu saraksts ir izdzēsts! Atveriet citu uzdevumu sarakstu vai "
+"izveidojiet jaunu."
+
+#: src/TodoPage.qml:232 src/TodoPage.qml:271
+#, kde-format
+msgctxt "@button"
+msgid "Create New To-Do List…"
+msgstr "Izveidot jaunu uzdevumu sarakstu…"
+
+#: src/TodoPage.qml:251
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New To-Do…"
+msgstr "Jauns uzdevums…"
+
+#: src/TodoPage.qml:263
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open To-Do List…"
+msgstr "Atvērt uzdevumu sarakstu…"
+
+#: src/TodoPage.qml:277
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Help…"
+msgstr "Palīdzība…"
+
+#: src/TodoPage.qml:284
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Auto-insert creation date"
+msgstr "Automātiski ievietot izveides datumu"
+
+#: src/TodoPage.qml:288
+#, kde-format
+msgctxt "A checkbox for toggling this setting"
+msgid "Insert a creation date for any new task automatically"
+msgstr "Automātiski ievietot izveides datumu katram jaunam uzdevumam"
+
+#: src/TodoPage.qml:296
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Auto-reload on external changes"
+msgstr "Automātiski ielādēt no jauna pēc ārējām izmaiņām"
+
+#: src/TodoPage.qml:300
+#, kde-format
+msgctxt "A checkbox for toggling this setting"
+msgid ""
+"Reload the to-do list automatically when it changes on disk, such as through "
+"cloud sync"
+msgstr ""
+"Automātiski ielādēt uzdevumu sarakstu no jauna, kad tas mainās diskā, "
+"piemēram, mākoņa sinhronizācijas dēļ"
+
+#: src/TodoPage.qml:308
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "About KomoDo"
+msgstr "Par KomoDo"
+
+#: src/TodoPage.qml:314
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "About KDE"
+msgstr "Par KDE"
+
+#: src/TodoPage.qml:365
+#, kde-format
+msgctxt "Welcome introduction text"
+msgid ""
+"<p>KomoDo is a To-Do list application that uses <a href='https://github.com/"
+"todotxt/todo.txt'>todo.txt</a> rules.</p><p>The rules are fairly quick to "
+"learn and KomoDo has help sections for it: <br>On the toolbar, click the "
+"<i><interface>Help…</interface></i> button.<br>While editing a task, click "
+"the <i><interface>Syntax Information…</interface></i> button.</p><p>You can "
+"follow the rules as much or as little as you wish.<br> Feel free to "
+"experiment to find out your ideal way of managing tasks.</p><p>Click "
+"<i><interface>Open To-Do list…</interface></i> to use an existing list or "
+"<i><interface>Create New To-Do list…</interface></i> to start a new list.</p>"
+msgstr ""
+"<p>KomoDo ir uzdevumu sarakstu lietotne, kas lieto <a href='https://github."
+"com/todotxt/todo.txt'>todo.txt</a> noteikumus.</p><p>Noteikumus var apgūt "
+"diezgan ātri, un KomoDo tiem ir palīdzības sadaļas: <br>rīkjoslā "
+"noklikšķiniet uz pogas <i><interface>Palīdzība…</interface></i>;"
+"<br>rediģējot uzdevumu, noklikšķiniet uz pogas <i><interface>Sintakses "
+"informācija…</interface></i>.</p><p>Noteikumiem varat sekot tik daudz vai "
+"tik maz, cik vēlaties.<br> Droši eksperimentējiet, lai atrastu sev ideālo "
+"uzdevumu pārvaldības veidu.</p><p>Noklikšķiniet uz <i><interface>Atvērt "
+"uzdevumu sarakstu…</interface></i>, lai lietotu esošu sarakstu, vai uz "
+"<i><interface>Izveidot jaunu uzdevumu sarakstu…</interface></i>, lai sāktu "
+"jaunu sarakstu.</p>"
+
+#: src/ui/TodoDelegate.qml:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Toggle completion status"
+msgstr "Pārslēgt pabeigšanas statusu"
+
+#: src/ui/TodoDelegate.qml:106
+#, kde-format
+msgid "Priority"
+msgstr "Prioritāte"
+
+#: src/ui/TodoDelegate.qml:203
+#, kde-format
+msgid "Task completion date"
+msgstr "Uzdevuma pabeigšanas datums"
+
+#: src/ui/TodoDelegate.qml:216
+#, kde-format
+msgid "Task due date"
+msgstr "Uzdevuma izpildes termiņš"
+
+#: src/ui/TodoDelegate.qml:229
+#, kde-format
+msgid "Task creation date"
+msgstr "Uzdevuma izveides datums"
+
+#: src/ui/TodoDelegate.qml:246
+#, kde-format
+msgctxt "@button"
+msgid "Edit in KomoDo…"
+msgstr "Rediģēt lietotnē KomoDo…"
+
+#: src/ui/TodoDelegate.qml:268
+#, kde-format
+msgctxt "@button"
+msgid "Edit"
+msgstr "Rediģēt"
+
+#: src/ui/TodoDelegate.qml:292
+#, kde-format
+msgctxt "@button"
+msgid "Delete"
+msgstr "Dzēst"
+
+#: src/ui/TodoDelegate.qml:329
+#, kde-format
+msgctxt "Placeholder text for creating new tasks"
+msgid "(A) YYYY-MM-DD Description +Project @Context key:value"
+msgstr "(A) GGGG-MM-DD Apraksts +Projekts @Konteksts atslēga:vērtība"
+
+#: src/ui/TodoDelegate.qml:365
+#, kde-format
+msgctxt "@button"
+msgid "Insert Date…"
+msgstr "Ievietot datumu…"
+
+#: src/ui/TodoDelegate.qml:367
+#, kde-format
+msgid "Open a date picker and insert it at cursor position"
+msgstr "Atvērt datuma izvēli un ievietot datumu kursora vietā"
+
+#: src/ui/TodoDelegate.qml:379
+#, kde-format
+msgid "Syntax Information"
+msgstr "Sintakses informācija"
+
+#: src/ui/TodoDelegate.qml:384
+#, kde-format
+msgctxt "Syntax quick guide"
+msgid ""
+"<p>Order of items matters:</p><pre>Completion Priority Creation-Date "
+"Description</pre><ul><li>x : Completion status. Remove to set task "
+"incompleted.</li><li>(A) : Priority. Can be from A to Z. Optional.</"
+"li><li>Completion Date: Date in Year-Month-Day format. Add only if there is "
+"creation date and task is completed.</li><li>Creation date: Date in Year-"
+"Month-Day format. Optional, but recommended.</li><li>Description: General "
+"task description. Mandatory.<ul><li>+Project: Projects this task is relevant "
+"to. Optional.</li><li>@Context: In which contexts this task is relevant in. "
+"Optional.</li><li>key:value: Various key-value pairs of information. "
+"Optional.</li></ul></li></ul><p>Description, contexts, key:value-pairs and "
+"projects can be mixed with each other.</p><p>For more detailed information "
+"and examples, click on the Help button.</p><br>"
+msgstr ""
+"<p>Elementu secībai ir nozīme:</p><pre>Pabeigšana Prioritāte Izveides-datums "
+"Apraksts</pre><ul><li>x : pabeigšanas statuss. Noņemiet, lai uzdevumu "
+"iestatītu kā nepabeigtu.</li><li>(A) : prioritāte. Var būt no A līdz Z. "
+"Neobligāta.</li><li>Pabeigšanas datums: datums formātā gads-mēnesis-diena. "
+"Pievienojiet tikai tad, ja ir izveides datums un uzdevums ir pabeigts.</"
+"li><li>Izveides datums: datums formātā gads-mēnesis-diena. Neobligāts, bet "
+"ieteicams.</li><li>Apraksts: vispārīgs uzdevuma apraksts. Obligāts.<ul><li>"
+"+Projekts: projekti, uz kuriem šis uzdevums attiecas. Neobligāti.</"
+"li><li>@Konteksts: konteksti, kuros šis uzdevums ir aktuāls. Neobligāti.</"
+"li><li>atslēga:vērtība: dažādi informācijas atslēgas–vērtības pāri. "
+"Neobligāti.</li></ul></li></ul><p>Aprakstu, kontekstus, atslēgas:vērtības "
+"pārus un projektus var jaukt savā starpā.</p><p>Sīkākai informācijai un "
+"piemēriem noklikšķiniet uz pogas „Palīdzība“.</p><br>"
+
+#: src/ui/TodoDelegate.qml:389
+#, kde-format
+msgid "Syntax Information…"
+msgstr "Sintakses informācija…"
+
+#: src/ui/TodoDelegate.qml:397
+#, kde-format
+msgid "Show todo.txt syntax reference"
+msgstr "Rādīt todo.txt sintakses uzziņu"
+
+#: src/ui/TodoDelegate.qml:411
+#, kde-format
+msgctxt "@button"
+msgid "Save"
+msgstr "Saglabāt"
+
+#: src/ui/TodoDelegate.qml:432
+#, kde-format
+msgctxt "@button"
+msgid "Cancel"
+msgstr "Atcelt"
